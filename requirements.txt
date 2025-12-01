@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+python-multipart
+
+streamlit
+
+python-dotenv
+
+groq
+mistralai
+
+pypdf2
+python-docx
+python-pptx
+openpyxl
+beautifulsoup4
+
+pillow
+pydub
+pymupdf   # pour PDF -> images (OCR Mistral sur PDF scannés)
